@@ -13,7 +13,7 @@ Simple Tic Tac Toe game built using Python and Tkinter GUI.
 
 This project helped me learn:
 
-Understanding GUI event handling 
-Practising basic logic condition (if, loop)
-Implement game state management
-Basic implementation of Tkinter
+- Understanding GUI event handling 
+- Practising basic logic condition (if, loop)
+- Implement game state management
+- Basic implementation of Tkinter
